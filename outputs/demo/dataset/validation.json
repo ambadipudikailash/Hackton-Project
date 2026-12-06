@@ -1,0 +1,267 @@
+{
+  "tasks": 180,
+  "pairs": 60,
+  "clean_pixel_checks": 120,
+  "stress_recipe_checks": 60,
+  "cross_split_topology_max_overlap": "No cross-split layout differs by <=1 door after rotation/reflection",
+  "counts": [
+    {
+      "split": "dev",
+      "condition": "clean",
+      "answer": "2",
+      "n": 4
+    },
+    {
+      "split": "dev",
+      "condition": "clean",
+      "answer": "3",
+      "n": 4
+    },
+    {
+      "split": "dev",
+      "condition": "clean",
+      "answer": "4",
+      "n": 7
+    },
+    {
+      "split": "dev",
+      "condition": "clean",
+      "answer": "5",
+      "n": 2
+    },
+    {
+      "split": "dev",
+      "condition": "clean",
+      "answer": "6",
+      "n": 2
+    },
+    {
+      "split": "dev",
+      "condition": "clean",
+      "answer": "7",
+      "n": 1
+    },
+    {
+      "split": "dev",
+      "condition": "clean",
+      "answer": "unreachable",
+      "n": 4
+    },
+    {
+      "split": "dev",
+      "condition": "stress",
+      "answer": "2",
+      "n": 1
+    },
+    {
+      "split": "dev",
+      "condition": "stress",
+      "answer": "3",
+      "n": 1
+    },
+    {
+      "split": "dev",
+      "condition": "stress",
+      "answer": "4",
+      "n": 2
+    },
+    {
+      "split": "dev",
+      "condition": "stress",
+      "answer": "5",
+      "n": 1
+    },
+    {
+      "split": "dev",
+      "condition": "stress",
+      "answer": "6",
+      "n": 2
+    },
+    {
+      "split": "dev",
+      "condition": "stress",
+      "answer": "7",
+      "n": 1
+    },
+    {
+      "split": "dev",
+      "condition": "stress",
+      "answer": "unreachable",
+      "n": 4
+    },
+    {
+      "split": "shift",
+      "condition": "clean",
+      "answer": "2",
+      "n": 2
+    },
+    {
+      "split": "shift",
+      "condition": "clean",
+      "answer": "3",
+      "n": 6
+    },
+    {
+      "split": "shift",
+      "condition": "clean",
+      "answer": "4",
+      "n": 5
+    },
+    {
+      "split": "shift",
+      "condition": "clean",
+      "answer": "5",
+      "n": 3
+    },
+    {
+      "split": "shift",
+      "condition": "clean",
+      "answer": "6",
+      "n": 2
+    },
+    {
+      "split": "shift",
+      "condition": "clean",
+      "answer": "7",
+      "n": 1
+    },
+    {
+      "split": "shift",
+      "condition": "clean",
+      "answer": "9",
+      "n": 1
+    },
+    {
+      "split": "shift",
+      "condition": "clean",
+      "answer": "unreachable",
+      "n": 4
+    },
+    {
+      "split": "shift",
+      "condition": "stress",
+      "answer": "3",
+      "n": 2
+    },
+    {
+      "split": "shift",
+      "condition": "stress",
+      "answer": "4",
+      "n": 3
+    },
+    {
+      "split": "shift",
+      "condition": "stress",
+      "answer": "5",
+      "n": 1
+    },
+    {
+      "split": "shift",
+      "condition": "stress",
+      "answer": "6",
+      "n": 1
+    },
+    {
+      "split": "shift",
+      "condition": "stress",
+      "answer": "9",
+      "n": 1
+    },
+    {
+      "split": "shift",
+      "condition": "stress",
+      "answer": "unreachable",
+      "n": 4
+    },
+    {
+      "split": "test",
+      "condition": "clean",
+      "answer": "2",
+      "n": 6
+    },
+    {
+      "split": "test",
+      "condition": "clean",
+      "answer": "3",
+      "n": 25
+    },
+    {
+      "split": "test",
+      "condition": "clean",
+      "answer": "4",
+      "n": 11
+    },
+    {
+      "split": "test",
+      "condition": "clean",
+      "answer": "5",
+      "n": 11
+    },
+    {
+      "split": "test",
+      "condition": "clean",
+      "answer": "6",
+      "n": 3
+    },
+    {
+      "split": "test",
+      "condition": "clean",
+      "answer": "7",
+      "n": 1
+    },
+    {
+      "split": "test",
+      "condition": "clean",
+      "answer": "8",
+      "n": 3
+    },
+    {
+      "split": "test",
+      "condition": "clean",
+      "answer": "unreachable",
+      "n": 12
+    },
+    {
+      "split": "test",
+      "condition": "stress",
+      "answer": "2",
+      "n": 2
+    },
+    {
+      "split": "test",
+      "condition": "stress",
+      "answer": "3",
+      "n": 6
+    },
+    {
+      "split": "test",
+      "condition": "stress",
+      "answer": "4",
+      "n": 5
+    },
+    {
+      "split": "test",
+      "condition": "stress",
+      "answer": "5",
+      "n": 9
+    },
+    {
+      "split": "test",
+      "condition": "stress",
+      "answer": "7",
+      "n": 1
+    },
+    {
+      "split": "test",
+      "condition": "stress",
+      "answer": "8",
+      "n": 1
+    },
+    {
+      "split": "test",
+      "condition": "stress",
+      "answer": "unreachable",
+      "n": 12
+    }
+  ]
+}

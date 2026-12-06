@@ -1,0 +1,8 @@
+Python 3.12.16
+Pillow 13.0.0
+Comparing two independent default-seed generations (all PNGs and manifests):
+diff exit status: 0
+Dataset SHA-256:
+473719580386a4865cd2c3dffd55b88adcb73f138886fa91f018aa154b506c28  outputs/demo/dataset/questions.jsonl
+775c00dac67b54630b0f982dd50cc6f5f5a1153099cf4d644d172d301ca3a0e1  outputs/demo/dataset/answers.jsonl
+a9ae46f7bac22fbbe0b1170b1184fa2b65e44fb1f522bc06486993a9e6403dba  outputs/demo/dataset/scenes.jsonl

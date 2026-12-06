@@ -1,0 +1,10 @@
+test_api_images_and_blind_control_contract (test_doorcheck.DoorCheck.test_api_images_and_blind_control_contract) ... ok
+test_known_path_and_sealed_door (test_doorcheck.DoorCheck.test_known_path_and_sealed_door) ... ok
+test_repeatable_generation_and_end_to_end_report (test_doorcheck.DoorCheck.test_repeatable_generation_and_end_to_end_report) ... ok
+test_scoring (test_doorcheck.DoorCheck.test_scoring) ... ok
+test_wrong_answer_and_render_bug_are_rejected (test_doorcheck.DoorCheck.test_wrong_answer_and_render_bug_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.379s
+
+OK

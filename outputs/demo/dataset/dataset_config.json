@@ -1,0 +1,9 @@
+{
+  "seed": 20261206,
+  "layouts": {
+    "dev": 12,
+    "test": 36,
+    "shift": 12
+  },
+  "stress": true
+}
