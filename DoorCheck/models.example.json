@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Organizer vision A",
+    "mode": "vision",
+    "url_env": "DOORCHECK_A_URL",
+    "key_env": "DOORCHECK_A_KEY",
+    "model_env": "DOORCHECK_A_MODEL",
+    "parameters": {"temperature": 0}
+  },
+  {
+    "label": "Organizer vision B",
+    "mode": "vision",
+    "url_env": "DOORCHECK_B_URL",
+    "key_env": "DOORCHECK_B_KEY",
+    "model_env": "DOORCHECK_B_MODEL",
+    "parameters": {"temperature": 0}
+  },
+  {
+    "label": "Organizer model A without image",
+    "mode": "text",
+    "url_env": "DOORCHECK_A_URL",
+    "key_env": "DOORCHECK_A_KEY",
+    "model_env": "DOORCHECK_A_MODEL",
+    "parameters": {"temperature": 0}
+  }
+]
